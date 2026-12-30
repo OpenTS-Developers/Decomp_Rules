@@ -11,7 +11,7 @@ Seen on: VC5 (Dune 2000)
 | --- | --- |
 | `vc5-rtm-compiler` | CL 11.00.7022 (C1XX.DLL and C2.EXE 11.00; C2 SHA-256 `6d1406af5f62647347cfa7175cd7e108b838d6841a546396f29252198a14d73d`), LINK 5.00.7022, NMAKE 1.62.7022 |
 | `vc5-headers`, `vc5-crt` | VC5 SDK headers and runtime libraries/sources |
-| `vc5-sp3-linker` (optional) | LINK 5.10.7303; Dune's build links with the RTM linker |
+| `vc5-sp3-linker` | LINK 5.10.7303; links the US build of Dune 2000 1.02, the other versions use the RTM linker |
 
 The game's `game.toml` lists the components it uses; a game can mix in other compilers (Dune builds its VQA modules with VC6; see the
 [VC6 pack](../vc6/rules.md)). Each component manifest names its rules pack. `ws toolchain install GAME` installs the components into
